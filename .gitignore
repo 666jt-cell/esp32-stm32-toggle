@@ -1,0 +1,13 @@
+# 本地截图与临时缓存
+.screenshots/
+*.tmp
+
+# 编译产物与构建目录
+build/
+*.o
+*.elf
+*.map
+
+# 系统文件
+Thumbs.db
+.DS_Store
